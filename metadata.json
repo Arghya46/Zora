@@ -1,0 +1,6 @@
+{
+  "name": "Vedic Oracle",
+  "description": "Vedic Astrology App focusing on charts, daily horoscopes, Vimshottari Dashas, and AI counseling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
